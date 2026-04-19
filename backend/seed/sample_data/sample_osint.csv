@@ -1,0 +1,6 @@
+title,description,latitude,longitude,type,source,category,confidence,tags
+Social Media Alert - Bhopal,Trending hashtag analysis indicates growing public discontent regarding water supply in Bhopal,23.2599,77.4126,OSINT,Web Scraper,Social Media,68,"water-crisis,public-sentiment"
+Financial Anomaly - Surat,Unusual forex transaction patterns detected in Surat diamond market,21.1702,72.8311,OSINT,MongoDB Auto-Fetch,Financial Data,74,"finance,diamond,anomaly"
+News Monitoring - Chandigarh,Multiple news sources report new smart city project approval for Chandigarh,30.7333,76.7794,OSINT,S3 Retrieval,News Report,82,"smart-city,development"
+Satellite Feed - Goa Coast,Ship tracking data shows deviation of 3 cargo vessels from standard route near Goa,15.2993,74.1240,OSINT,S3 Retrieval,Satellite Feed,60,"maritime,route-deviation"
+Web Intel - Indore,Dark web monitoring detected sale of leaked database purportedly from Indore municipal corporation,22.7196,75.8577,OSINT,Web Scraper,News Report,55,"cyber,data-breach,municipal"

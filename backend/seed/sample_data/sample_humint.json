@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Agent Report - Siliguri Corridor",
+    "description": "Source confirms increased truck traffic through the Siliguri Corridor. Possible commercial goods stockpiling ahead of festive season.",
+    "latitude": 26.7271,
+    "longitude": 88.3953,
+    "type": "HUMINT",
+    "source": "Agent Debrief",
+    "category": "Field Report",
+    "confidence": 70,
+    "tags": ["corridor", "trade", "stockpiling"]
+  },
+  {
+    "title": "Community Assessment - Nagpur",
+    "description": "Ground team reports successful completion of voter awareness campaign in Nagpur rural districts. High community engagement observed.",
+    "latitude": 21.1458,
+    "longitude": 79.0882,
+    "type": "HUMINT",
+    "source": "Field Report",
+    "category": "Meeting Record",
+    "confidence": 85,
+    "tags": ["community", "voter-awareness", "rural"]
+  },
+  {
+    "title": "Informant Intel - Rann of Kutch",
+    "description": "Reliable source reports unusual nocturnal activity near abandoned salt pans in Rann of Kutch. Requires further investigation.",
+    "latitude": 23.7337,
+    "longitude": 69.8597,
+    "type": "HUMINT",
+    "source": "Informant Debrief",
+    "category": "Informant Debrief",
+    "confidence": 48,
+    "tags": ["border", "nocturnal", "investigation"]
+  },
+  {
+    "title": "Surveillance Update - Dehradun",
+    "description": "Routine surveillance of Dehradun cantonment area. All movements within normal parameters. No concerns noted.",
+    "latitude": 30.3165,
+    "longitude": 78.0322,
+    "type": "HUMINT",
+    "source": "CSV Import",
+    "category": "Surveillance Log",
+    "confidence": 90,
+    "tags": ["surveillance", "routine", "cantonment"]
+  },
+  {
+    "title": "Contact Report - Coimbatore Industrial Belt",
+    "description": "Local industry contact reports labor shortages in Coimbatore textile mills due to seasonal migration back to home states.",
+    "latitude": 11.0168,
+    "longitude": 76.9558,
+    "type": "HUMINT",
+    "source": "Agent Debrief",
+    "category": "Meeting Record",
+    "confidence": 75,
+    "tags": ["industry", "labor", "migration"]
+  }
+]

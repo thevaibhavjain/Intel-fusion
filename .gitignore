@@ -1,0 +1,11 @@
+node_modules/
+.env
+uploads/images/*
+uploads/temp/*
+!uploads/images/.gitkeep
+!uploads/temp/.gitkeep
+dist/
+.DS_Store
+*.log
+*.pdf
+.claude
