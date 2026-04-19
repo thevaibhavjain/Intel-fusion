@@ -66,6 +66,7 @@ function App() {
     <div className="flex h-screen w-screen overflow-hidden bg-slate-950">
       <Toaster
         position="top-right"
+        containerStyle={{ zIndex: 99999 }}
         toastOptions={{
           style: { background: '#1e293b', color: '#e2e8f0', border: '1px solid #334155' },
         }}

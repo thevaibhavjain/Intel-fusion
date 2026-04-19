@@ -30,6 +30,9 @@ body {
 .custom-scrollbar::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 3px; }
 .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #6b7280; }
 
-.leaflet-container { background: #1e293b !important; }
+.leaflet-container { background: #1e293b !important; z-index: 1 !important; }
 .leaflet-popup-content-wrapper { background: #fff; border-radius: 12px; }
 .leaflet-popup-content { margin: 12px 16px; }
+
+/* Ensure modals render above the map */
+.upload-modal-overlay { z-index: 9999 !important; }
